@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|
   s.name              = 'BrazeNotificationService'
-  s.version           = '19.1.0'
+  s.version           = '19.2.0'
   s.summary           = 'Braze notification service extension library providing support for Rich Push notifications.'
 
   s.homepage          = 'https://braze.com'
@@ -9,8 +9,8 @@ Pod::Spec.new do |s|
   s.authors           = 'Braze, Inc.'
 
   s.source            = {
-    :http => 'https://github.com/braze-inc/braze-swift-sdk-prebuilt-dynamic/releases/download/19.1.0/BrazeNotificationService.zip',
-    :sha256 => '4c1c3ad2102908e4e0c1366aa5267b9d85ca44115e444c7e563cb8fea6cc8cc9'
+    :http => 'https://github.com/braze-inc/braze-swift-sdk-prebuilt-dynamic/releases/download/19.2.0/BrazeNotificationService.zip',
+    :sha256 => '2c1d6f5c6cbe638ad3962defa09043ba382cbee9dddbc0fc27f7cf73318ba697'
   }
 
   s.swift_version               = '5.0'
