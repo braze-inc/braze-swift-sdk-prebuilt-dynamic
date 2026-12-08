@@ -5,14 +5,14 @@
 
 <p align="center">
   <a href="https://github.com/braze-inc/braze-swift-sdk/releases">
-    <img src="https://badgen.net/badge/version/19.2.0/blue" alt="Version: 19.2.0">
+    <img src="https://badgen.net/badge/version/20.0.0/blue" alt="Version: 20.0.0">
   </a>
   <a href="#">
     <img src="https://badgen.net/badge/platforms/iOS%20%7C%20visionOS%20%7C%20tvOS%20%7C%20Mac%20Catalyst/orange"
       alt="Platforms: iOS - visionOS – tvOS – Mac Catalyst">
   </a>
   <a href="#">
-    <img src="https://badgen.net/badge/package%20managers/SwiftPM%20%7C%20CocoaPods/green" alt="Package Managers: SwiftPM - CocoaPods">
+    <img src="https://badgen.net/badge/package%20managers/SwiftPM/green" alt="Package Managers: SwiftPM">
   </a>
   <a href="https://github.com/braze-inc/braze-swift-sdk/blob/main/LICENSE">
     <img src="https://badgen.net/badge/license/Commercial/black" alt="License: Commercial">
@@ -29,17 +29,6 @@ This repository is provided as an alternative for the main Braze Swift SDK repos
 
 Follow the steps described in our [_Swift Package Manager integration_](https://www.braze.com/docs/developer_guide/platform_integration_guides/swift/initial_sdk_setup/installation_methods/swift_package_manager/) article, replacing the URL of the repository with `https://github.com/braze-inc/braze-swift-sdk-prebuilt-dynamic`.
 
-### CocoaPods
-
-Follow the steps described in our [_CocoaPods integration_](https://www.braze.com/docs/developer_guide/platform_integration_guides/swift/initial_sdk_setup/installation_methods/cocoapods/) article.
-
-In your podfile, for each statement referencing a Braze pod, add a `:podspec` statement, replacing `<version>` in the URL as follows:
-
-```ruby
-pod 'BrazeKit', :podspec => 'https://raw.githubusercontent.com/braze-inc/braze-swift-sdk-prebuilt-dynamic/<version>/BrazeKit.podspec'
-pod 'BrazeUI', :podspec => 'https://raw.githubusercontent.com/braze-inc/braze-swift-sdk-prebuilt-dynamic/<version>/BrazeUI.podspec'
-...
-```
 
 ## Alternative Repositories
 
