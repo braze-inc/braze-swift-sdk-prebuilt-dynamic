@@ -40,28 +40,28 @@ let package = Package(
   targets: [
     .binaryTarget(
       name: "BrazeKit",
-      url: "https://github.com/braze-inc/braze-swift-sdk-prebuilt-dynamic/releases/download/20.0.0/BrazeKit.zip",
-      checksum: "1855df35a3932577e9991e8d7672e00245abfecbf0fde272b1cf1a271b2b3edc"
+      url: "https://github.com/braze-inc/braze-swift-sdk-prebuilt-dynamic/releases/download/20.0.1/BrazeKit.zip",
+      checksum: "f479cab3b52e44141f373d5c40f01f9e06323bd6e56cd2ffd8a149d1c3d9024c"
     ),
     .binaryTarget(
       name: "BrazeUI",
-      url: "https://github.com/braze-inc/braze-swift-sdk-prebuilt-dynamic/releases/download/20.0.0/BrazeUI.zip",
-      checksum: "56af970770d7f732e22cf3e464fbe1a2cbb63597a28a9758834f7a3f8553b9a0"
+      url: "https://github.com/braze-inc/braze-swift-sdk-prebuilt-dynamic/releases/download/20.0.1/BrazeUI.zip",
+      checksum: "b1c9ef583fa25abe62b2ce2d47bd658f90cad3926aab29ea9143ca4016927307"
     ),
     .binaryTarget(
       name: "BrazeLocation",
-      url: "https://github.com/braze-inc/braze-swift-sdk-prebuilt-dynamic/releases/download/20.0.0/BrazeLocation.zip",
-      checksum: "811498b2b5491c755673a4e6519343a5f20de3868f6ff1aa1dd10d623a3b5cdf"
+      url: "https://github.com/braze-inc/braze-swift-sdk-prebuilt-dynamic/releases/download/20.0.1/BrazeLocation.zip",
+      checksum: "434d85cedcafd5729085e33c0b70a2e05b45ccac515341b49b07df39d6e86a00"
     ),
     .binaryTarget(
       name: "BrazeNotificationService",
-      url: "https://github.com/braze-inc/braze-swift-sdk-prebuilt-dynamic/releases/download/20.0.0/BrazeNotificationService.zip",
-      checksum: "070f38dd5a4d487be56e5fde0909d711b2baa6cf4f7b884ec31fe3ac8a6647ce"
+      url: "https://github.com/braze-inc/braze-swift-sdk-prebuilt-dynamic/releases/download/20.0.1/BrazeNotificationService.zip",
+      checksum: "8a5e623892c4be291cab93aa32d3d85a9f2885b36e8f82fa8fff5819d03548f8"
     ),
     .binaryTarget(
       name: "BrazePushStory",
-      url: "https://github.com/braze-inc/braze-swift-sdk-prebuilt-dynamic/releases/download/20.0.0/BrazePushStory.zip",
-      checksum: "a9cee62ef9ea5a193da6cf3e513769fad8d9359a30b36596e7f0b6f673ab5821"
+      url: "https://github.com/braze-inc/braze-swift-sdk-prebuilt-dynamic/releases/download/20.0.1/BrazePushStory.zip",
+      checksum: "0cc60269aad27e32aa5d39b36a1e82e9af2b2e3404b82375b6eb340ca1a43ee3"
     ),
   ]
 )
